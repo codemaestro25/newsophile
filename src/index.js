@@ -14,4 +14,6 @@ root.render(
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
+//just learning git fork and pull request
+//i made these changes to test the pull request and fork functionality of git
 reportWebVitals();
